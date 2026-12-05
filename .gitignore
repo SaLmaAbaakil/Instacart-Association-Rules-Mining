@@ -5,3 +5,6 @@ __pycache__/
 .venv/
 .env
 results/*.pkl
+notebooks/01_data_exploration
+notebooks/02_data_preprocessing
+notebooks/03_department_analysis
